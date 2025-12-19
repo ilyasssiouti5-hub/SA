@@ -1,0 +1,192 @@
+===========================================
+IMAGE GUIDE FOR MARRAKECH HOSTEL WEBSITE
+===========================================
+
+This folder should contain your actual property images. Currently, the website uses placeholder images from Unsplash.
+
+RECOMMENDED IMAGE SPECIFICATIONS:
+===========================================
+
+1. HERO SECTION IMAGE
+   - Filename: hero-main.jpg
+   - Size: 1200 x 800 pixels
+   - Format: JPG or WebP
+   - Description: Main exterior or welcoming interior shot
+   - Current placeholder: Unsplash hotel image
+
+2. ABOUT SECTION IMAGE
+   - Filename: about-property.jpg
+   - Size: 800 x 600 pixels
+   - Format: JPG or WebP
+   - Description: Comfortable interior or exterior view
+   - Current placeholder: Unsplash hotel interior
+
+3. ACCOMMODATION IMAGES (4 images needed)
+   
+   a) Hostel Beds
+      - Filename: hostel-beds.jpg
+      - Size: 600 x 400 pixels
+      - Description: Dormitory-style room with bunk beds
+   
+   b) Private Rooms
+      - Filename: private-room.jpg
+      - Size: 600 x 400 pixels
+      - Description: Cozy private bedroom
+   
+   c) Studios
+      - Filename: studio.jpg
+      - Size: 600 x 400 pixels
+      - Description: Studio with kitchenette
+   
+   d) Maison (House)
+      - Filename: maison.jpg
+      - Size: 600 x 400 pixels
+      - Description: Spacious house accommodation
+
+4. GALLERY IMAGES (6+ images recommended)
+   - Filenames: gallery-1.jpg, gallery-2.jpg, etc.
+   - Size: 800 x 600 pixels
+   - Format: JPG or WebP
+   - Descriptions:
+     * Room interiors
+     * Comfortable beds
+     * Common areas
+     * Bathrooms
+     * Kitchen areas
+     * Exterior views
+     * Moroccan decor details
+     * Outdoor spaces (if any)
+
+IMAGE OPTIMIZATION TIPS:
+===========================================
+
+1. COMPRESSION
+   - Use tools like TinyPNG, ImageOptim, or Squoosh
+   - Target file size: Under 200KB per image
+   - Maintain quality while reducing file size
+
+2. FORMAT
+   - JPG: Best for photos
+   - WebP: Modern format, better compression (recommended)
+   - PNG: Only for images requiring transparency
+
+3. DIMENSIONS
+   - Use exact dimensions listed above
+   - Maintain aspect ratios
+   - Crop images to focus on key features
+
+4. NAMING CONVENTION
+   - Use lowercase
+   - Use hyphens instead of spaces
+   - Be descriptive: "private-room-view.jpg"
+
+5. QUALITY GUIDELINES
+   - Well-lit photos
+   - Clean, tidy spaces
+   - Professional appearance
+   - Show key features clearly
+   - Avoid cluttered backgrounds
+
+HOW TO REPLACE PLACEHOLDER IMAGES:
+===========================================
+
+1. Add your images to this folder (/images/)
+
+2. Open index.html in a text editor
+
+3. Find and replace image URLs:
+   
+   FROM: https://images.unsplash.com/photo-XXXXXXX
+   TO: images/your-image-name.jpg
+
+4. Example replacement:
+   
+   OLD:
+   <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80" alt="...">
+   
+   NEW:
+   <img src="images/hero-main.jpg" alt="Marrakech Auberge Exterior">
+
+5. Update ALL image references throughout the HTML file
+
+6. Test the website locally to ensure all images load correctly
+
+PHOTOGRAPHY TIPS:
+===========================================
+
+If taking your own photos:
+
+1. LIGHTING
+   - Natural daylight is best
+   - Avoid harsh shadows
+   - Use golden hour (early morning/late afternoon)
+
+2. COMPOSITION
+   - Show the space from multiple angles
+   - Include wide shots and detail shots
+   - Keep the camera level
+   - Use the rule of thirds
+
+3. STAGING
+   - Clean and organize spaces
+   - Add fresh flowers or plants
+   - Ensure beds are made
+   - Remove personal items
+   - Add warm lighting
+
+4. EQUIPMENT
+   - Smartphone cameras work well
+   - Use a tripod for stability
+   - Clean the lens before shooting
+   - Take multiple shots of each space
+
+PROFESSIONAL PHOTOGRAPHY:
+===========================================
+
+Consider hiring a professional photographer for:
+- Higher quality images
+- Better composition
+- Professional editing
+- Consistent style
+- Increased bookings
+
+Cost: Usually 100-300 EUR for a full property shoot
+ROI: Professional photos can increase bookings by 30-50%
+
+STOCK PHOTOS (TEMPORARY SOLUTION):
+===========================================
+
+If you don't have photos yet, you can use free stock photos from:
+- Unsplash.com
+- Pexels.com
+- Pixabay.com
+
+Search terms:
+- "Moroccan hotel"
+- "Hostel room"
+- "Budget accommodation"
+- "Marrakech interior"
+- "Riad Morocco"
+
+LEGAL CONSIDERATIONS:
+===========================================
+
+- Only use images you own or have rights to use
+- Don't use copyrighted images without permission
+- Give credit if required by the license
+- Avoid using images of guests without consent
+
+NEED HELP?
+===========================================
+
+If you need assistance with:
+- Image optimization
+- Replacing images in the code
+- Professional photography recommendations
+- Image editing
+
+Contact a web developer or photographer in Marrakech.
+
+===========================================
+Last Updated: 2024
+===========================================
